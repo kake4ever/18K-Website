@@ -242,7 +242,7 @@
       '.service-card', '.svc-card', '.value-card', '.hygiene-item',
       '.testi-card', '.stat-item', '.menu-item', '.footer-grid > div',
       '.hero-sub', '.page-sub', '.page-hero-sub', '.section-overline',
-      '.hero-buttons', '.hero-cta', '.btn-primary', '.gold-divider',
+      '.hero-buttons', '.hero-cta', '.btn-primary', '.btn-call', '.gold-divider',
       '.services-cta p', '.cta-sub',
     ];
 
