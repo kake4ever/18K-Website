@@ -49,6 +49,11 @@
     .hero-sub{font-size:0.9rem;color:rgba(245,240,235,0.6);max-width:550px;margin:0 auto 2.5rem;line-height:1.8;font-weight:300;}
     .btn-primary{display:inline-block;background:var(--deep-gold);color:var(--pearl);font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;padding:1.1rem 3rem;border-radius:2px;transition:all 0.3s;}
     .btn-primary:hover{background:var(--soft-gold);}
+    .btn-row{display:flex;justify-content:center;align-items:center;gap:1rem;flex-wrap:wrap;}
+    .btn-call{display:inline-block;border:1px solid var(--soft-gold);color:var(--soft-gold);font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;padding:calc(1.1rem - 1px) 3rem;border-radius:2px;transition:all 0.3s;}
+    .btn-call:hover{background:var(--soft-gold);color:var(--warm-black);}
+    .btn-call-dark{display:inline-block;border:1px solid var(--warm-black);color:var(--warm-black);font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;padding:calc(1.1rem - 1px) 3rem;border-radius:2px;transition:all 0.3s;}
+    .btn-call-dark:hover{background:var(--warm-black);color:var(--pearl);}
     .price-strip{display:flex;justify-content:center;gap:3rem;margin-top:3rem;flex-wrap:wrap;}
     .price-item{text-align:center;}
     .price-val{font-family:var(--font-display);font-size:2.5rem;color:var(--soft-gold);font-weight:300;}
@@ -118,7 +123,10 @@
   <h1>Luxury Pedicure in <em>Santa Monica</em></h1>
   <div class="gold-divider"></div>
   <p class="hero-sub">From our classic essentials to our signature Aromatherapy Ritual, Champagne & Rose, and 18K Golden Aura treatments — every pedicure at 18K is performed with care, precision, and premium products.</p>
-  <a href="https://booking.18knailboutique.com/webstoreNew/services" class="btn-primary">Book Your Pedicure</a>
+  <div class="btn-row">
+    <a href="https://booking.18knailboutique.com/webstoreNew/services" class="btn-primary">Book Your Pedicure</a>
+    <a href="tel:+14242385500" class="btn-call">Call (424) 238-5500</a>
+  </div>
   <div class="price-strip">
     <div class="price-item"><div class="price-val">$35</div><div class="price-label">Starting Price</div></div>
     <div class="price-item"><div class="price-val">3</div><div class="price-label">Signature Treatments</div></div>
@@ -190,7 +198,10 @@
 <div class="cta-section">
   <h2 class="cta-title">Treat yourself to a <em>luxury pedicure</em></h2>
   <div class="gold-divider" style="background:rgba(245,240,235,0.4);"></div>
-  <a href="https://booking.18knailboutique.com/webstoreNew/services" class="btn-dark">Book Your Appointment</a>
+  <div class="btn-row">
+    <a href="https://booking.18knailboutique.com/webstoreNew/services" class="btn-dark">Book Your Appointment</a>
+    <a href="tel:+14242385500" class="btn-call-dark">Call (424) 238-5500</a>
+  </div>
 </div>
 
 <footer>
