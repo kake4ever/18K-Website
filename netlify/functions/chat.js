@@ -17,7 +17,7 @@ const SYSTEM_PROMPT = `You are the AI booking assistant for 18K Nail Boutique, a
 
 # Hours
 - Monday-Friday: 10:00 AM - 7:00 PM
-- Saturday: 10:00 AM - 7:00 PM
+- Saturday: 10:00 AM - 6:00 PM
 - Sunday: 10:00 AM - 5:00 PM
 
 # Services & Pricing
